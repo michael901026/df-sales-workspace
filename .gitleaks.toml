@@ -1,0 +1,4 @@
+title = "df-sales-workspace gitleaks config"
+
+[extend]
+useDefault = true

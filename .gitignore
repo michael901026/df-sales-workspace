@@ -1,0 +1,11 @@
+reference/
+local-samples/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+exports/
+.env*
+node_modules/
+dist/
+*.log

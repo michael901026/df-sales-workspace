@@ -1,0 +1,14 @@
+{
+  "tenantId": "20e3917d-fdba-4aee-9116-81c79e035d4a",
+  "clientId": "REPLACE_WITH_ENTRA_CLIENT_ID",
+  "siteUrl": "https://thaiunion.sharepoint.com/teams/DFWorkspace",
+  "redirectUri": "https://michael901026.github.io/df-sales-workspace/",
+  "lists": {
+    "rows": "DF_Rows",
+    "changeLog": "DF_ChangeLog",
+    "materials": "DF_Materials",
+    "picOverrides": "DF_PicOverrides",
+    "users": "DF_Users",
+    "settings": "DF_Settings"
+  }
+}
